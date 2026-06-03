@@ -1,0 +1,45 @@
+/* Coinbox Design System — global CSS variables (light default) */
+/* Full runtime theming via ThemeProvider injects product-specific overrides */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg, #ffffff);
+  color: var(--color-fg, #0a0b0d);
+  line-height: 1.5;
+}
+
+/* Focus visible for accessibility */
+:focus-visible {
+  outline: 2px solid var(--color-bgPrimary, #0052ff);
+  outline-offset: 2px;
+}
+
+/* Monospace for financial data */
+.coinbox-mono {
+  font-family: var(--defaultFont-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes coinbox-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes coinbox-shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+@keyframes coinbox-ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}

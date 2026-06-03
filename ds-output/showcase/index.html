@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coinbox Design System</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../styles/globals.css">
+<style>
+  :root {
+    --color-bg: rgb(255,255,255); --color-fg: rgb(10,11,13); --color-fgMuted: rgb(91,97,110);
+    --color-bgPrimary: rgb(0,82,255); --color-bgPrimaryWash: rgb(245,248,255);
+    --color-bgSecondary: rgb(238,240,243); --color-bgLine: rgba(91,97,110,0.2);
+    --color-fgPrimary: rgb(0,82,255); --color-fgPositive: rgb(9,133,81);
+    --color-fgNegative: rgb(207,32,47); --color-bgPositiveWash: rgb(245,255,251);
+    --color-bgNegativeWash: rgb(255,245,246); --color-bgElevation1: rgb(255,255,255);
+    --color-accentSubtleBlue: rgb(245,248,255); --color-accentBoldBlue: rgb(0,82,255);
+    --color-accentSubtleGreen: rgb(245,255,251); --color-accentBoldGreen: rgb(9,133,81);
+    --shadow-elevation1: 0px 8px 12px rgba(0, 0, 0, 0.12); --shadow-elevation2: 0px 8px 24px rgba(0, 0, 0, 0.12);
+    --fontSize-display3: 2.5rem; --fontSize-title1: 1.75rem;
+    --fontSize-body: 1rem; --fontSize-label1: 0.875rem;
+    --fontSize-caption: 0.8125rem;
+    --space-1: 8px; --space-2: 16px; --space-3: 24px; --space-4: 32px;
+    --borderRadius-200: 8px; --borderRadius-300: 12px; --borderRadius-1000: 100000px;
+  }
+  body { font-family: var(--defaultFont-sans); background: var(--color-bg); color: var(--color-fg); }
+  .nav { display:flex; align-items:center; justify-content:space-between; padding:16px 32px; border-bottom:1px solid var(--color-bgLine); position:sticky; top:0; background:var(--color-bg); z-index:10; }
+  .nav-logo { font-weight:600; color:var(--color-fgPrimary); font-size:18px; }
+  .nav-links { display:flex; gap:24px; }
+  .nav-links a { color:var(--color-fgMuted); text-decoration:none; font-size:14px; }
+  .container { max-width:1200px; margin:0 auto; padding:48px 32px; }
+  section { margin-bottom:64px; }
+  h1 { font-size:var(--fontSize-display3); font-weight:400; margin:0 0 8px; }
+  h2 { font-size:var(--fontSize-title1); font-weight:600; margin:0 0 24px; border-bottom:1px solid var(--color-bgLine); padding-bottom:12px; }
+  h3 { font-size:18px; font-weight:600; margin:24px 0 12px; }
+  .subtitle { color:var(--color-fgMuted); margin-bottom:32px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(140px,1fr)); gap:12px; }
+  .swatch { border:1px solid var(--color-bgLine); border-radius:8px; overflow:hidden; }
+  .swatch-color { height:64px; }
+  .swatch-name { display:block; padding:8px; font-size:13px; font-weight:600; }
+  .swatch code { display:block; padding:0 8px 8px; font-size:11px; color:var(--color-fgMuted); }
+  .spectrum { display:flex; border-radius:8px; overflow:hidden; height:48px; margin-bottom:16px; }
+  .spectrum-step { flex:1; }
+  .type-row { margin-bottom:16px; padding-bottom:16px; border-bottom:1px solid var(--color-bgLine); }
+  .type-label { font-size:12px; color:var(--color-fgMuted); margin-bottom:4px; }
+  .spacing-row { display:flex; align-items:flex-end; gap:16px; flex-wrap:wrap; }
+  .spacing-block { background:var(--color-bgPrimaryWash); border:1px dashed var(--color-fgPrimary); display:flex; align-items:center; justify-content:center; font-size:12px; color:var(--color-fgPrimary); }
+  .btn { display:inline-flex; align-items:center; padding:12px 24px; border-radius:12px; font-size:14px; font-weight:600; cursor:pointer; border:none; font-family:inherit; }
+  .btn-primary { background:var(--color-bgPrimary); color:#fff; }
+  .btn-secondary { background:var(--color-bgSecondary); color:var(--color-fg); border:1px solid var(--color-bgLine); }
+  .btn-ghost { background:transparent; color:var(--color-fgPrimary); }
+  .btn-destructive { background:#cf202f; color:#fff; }
+  .btn-positive { background:#098551; color:#fff; }
+  .btn-row { display:flex; gap:12px; flex-wrap:wrap; align-items:center; }
+  .card { background:var(--color-bgElevation1); border:1px solid var(--color-bgLine); border-radius:12px; padding:24px; box-shadow:var(--shadow-elevation1); }
+  .badge { display:inline-flex; padding:4px 12px; border-radius:100000px; font-size:13px; font-weight:400; margin-right:8px; margin-bottom:8px; }
+  .badge-default { background:var(--color-bgSecondary); }
+  .badge-primary { background:var(--color-bgPrimaryWash); color:var(--color-fgPrimary); }
+  .badge-crypto { background:rgb(245,248,255); color:rgb(0,82,255); }
+  .badge-stocks { background:rgb(245,255,251); color:rgb(9,133,81); }
+  .badge-positive { background:var(--color-bgPositiveWash); color:var(--color-fgPositive); }
+  .badge-negative { background:var(--color-bgNegativeWash); color:var(--color-fgNegative); }
+  .input { padding:12px 16px; border-radius:8px; border:1px solid var(--color-bgLine); font-size:16px; width:100%; max-width:320px; font-family:inherit; }
+  .alert { padding:12px 16px; border-radius:8px; margin-bottom:12px; font-size:16px; }
+  .alert-info { background:var(--color-bgPrimaryWash); color:var(--color-fgPrimary); border:1px solid #73a2ff; }
+  .alert-success { background:var(--color-bgPositiveWash); color:var(--color-fgPositive); border:1px solid var(--color-fgPositive); }
+  .theme-compare { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+  .theme-panel { border-radius:12px; padding:24px; border:1px solid var(--color-bgLine); }
+  .theme-panel.crypto { background:rgb(245,248,255); border-color:rgb(0,82,255); }
+  .theme-panel.stocks { background:rgb(245,255,251); border-color:rgb(9,133,81); }
+  .asset-row { display:flex; justify-content:space-between; align-items:center; padding:16px; border-radius:8px; border:1px solid var(--color-bgLine); margin-bottom:8px; }
+  .asset-symbol { font-weight:600; }
+  .price-up { color:var(--color-fgPositive); font-family:var(--defaultFont-mono); }
+  .price-down { color:var(--color-fgNegative); font-family:var(--defaultFont-mono); }
+  table { width:100%; border-collapse:collapse; border:1px solid var(--color-bgLine); border-radius:8px; overflow:hidden; }
+  th { background:var(--color-bgSecondary); text-align:left; padding:12px 16px; font-size:14px; color:var(--color-fgMuted); }
+  td { padding:12px 16px; border-top:1px solid var(--color-bgLine); }
+  .hero { text-align:center; padding:80px 32px; background:linear-gradient(180deg, var(--color-bgPrimaryWash) 0%, var(--color-bg) 60%); }
+  .hero h1 { font-size:2.5rem; }
+  .stat-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+  .stat-card { padding:16px; border:1px solid var(--color-bgLine); border-radius:12px; }
+  .stat-label { font-size:13px; color:var(--color-fgMuted); text-transform:uppercase; }
+  .stat-value { font-size:20px; font-weight:600; font-family:var(--defaultFont-mono); margin-top:4px; }
+  @media(max-width:768px) { .theme-compare,.stat-grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-logo">Coinbox DS</div>
+  <div class="nav-links">
+    <a href="#colors">Colors</a>
+    <a href="#typography">Typography</a>
+    <a href="#components">Components</a>
+    <a href="#crypto">Crypto Theme</a>
+    <a href="#stocks">Stocks Theme</a>
+  </div>
+  <button class="btn btn-primary" style="padding:8px 16px;font-size:14px">Get started</button>
+</nav>
+
+<div class="hero">
+  <h1>The crypto & stocks design system</h1>
+  <p class="subtitle">Built from Coinbase CDS tokens · React components · Figma-ready variables</p>
+  <div class="btn-row" style="justify-content:center;margin-top:24px">
+    <button class="btn btn-primary">Start trading</button>
+    <button class="btn btn-secondary">View docs</button>
+  </div>
+</div>
+
+<div class="container">
+  <section id="colors">
+    <h2>Color System</h2>
+    <p class="subtitle">Semantic colors from Coinbase CDS defaultTheme</p>
+    <div class="grid">
+      <div class="swatch"><div class="swatch-color" style="background:rgb(0,82,255)"></div><span class="swatch-name">bgPrimary</span><code>rgb(0,82,255)</code></div>
+      <div class="swatch"><div class="swatch-color" style="background:rgb(10,11,13)"></div><span class="swatch-name">fg</span><code>rgb(10,11,13)</code></div>
+      <div class="swatch"><div class="swatch-color" style="background:rgb(91,97,110)"></div><span class="swatch-name">fgMuted</span><code>rgb(91,97,110)</code></div>
+      <div class="swatch"><div class="swatch-color" style="background:rgb(238,240,243)"></div><span class="swatch-name">bgSecondary</span><code>rgb(238,240,243)</code></div>
+      <div class="swatch"><div class="swatch-color" style="background:rgb(9,133,81)"></div><span class="swatch-name">fgPositive</span><code>rgb(9,133,81)</code></div>
+      <div class="swatch"><div class="swatch-color" style="background:rgb(207,32,47)"></div><span class="swatch-name">fgNegative</span><code>rgb(207,32,47)</code></div>
+      <div class="swatch"><div class="swatch-color" style="background:rgb(245,248,255)"></div><span class="swatch-name">bgPrimaryWash</span><code>rgb(245,248,255)</code></div>
+      <div class="swatch"><div class="swatch-color" style="background:rgb(245,255,251)"></div><span class="swatch-name">bgPositiveWash</span><code>rgb(245,255,251)</code></div>
+    </div>
+    <h3>Blue Spectrum (Crypto accent)</h3>
+    <div class="spectrum"><div class="spectrum-step" style="background:rgb(245,248,255)" title="blue0"></div><div class="spectrum-step" style="background:rgb(176,202,255)" title="blue10"></div><div class="spectrum-step" style="background:rgb(115,162,255)" title="blue20"></div><div class="spectrum-step" style="background:rgb(70,132,255)" title="blue30"></div><div class="spectrum-step" style="background:rgb(38,110,255)" title="blue40"></div><div class="spectrum-step" style="background:rgb(16,94,255)" title="blue50"></div><div class="spectrum-step" style="background:rgb(0,82,255)" title="blue60"></div><div class="spectrum-step" style="background:rgb(0,75,235)" title="blue70"></div><div class="spectrum-step" style="background:rgb(0,62,193)" title="blue80"></div><div class="spectrum-step" style="background:rgb(0,41,130)" title="blue90"></div><div class="spectrum-step" style="background:rgb(0,24,77)" title="blue100"></div></div>
+    <h3>Green Spectrum (Stocks accent)</h3>
+    <div class="spectrum"><div class="spectrum-step" style="background:rgb(245,255,251)" title="green0"></div><div class="spectrum-step" style="background:rgb(163,235,205)" title="green10"></div><div class="spectrum-step" style="background:rgb(101,214,167)" title="green20"></div><div class="spectrum-step" style="background:rgb(60,194,138)" title="green30"></div><div class="spectrum-step" style="background:rgb(34,173,115)" title="green40"></div><div class="spectrum-step" style="background:rgb(18,153,97)" title="green50"></div><div class="spectrum-step" style="background:rgb(9,133,81)" title="green60"></div><div class="spectrum-step" style="background:rgb(4,112,67)" title="green70"></div><div class="spectrum-step" style="background:rgb(2,83,50)" title="green80"></div><div class="spectrum-step" style="background:rgb(0,57,35)" title="green90"></div><div class="spectrum-step" style="background:rgb(0,31,18)" title="green100"></div></div>
+  </section>
+
+  <section id="typography">
+    <h2>Typography</h2>
+    
+    <div class="type-row">
+      <div class="type-label">display1 · 4rem · weight 400</div>
+      <div style="font-size:4rem;font-weight:400;line-height:4.5rem">The quick brown fox jumps over the lazy dog</div>
+    </div>
+    <div class="type-row">
+      <div class="type-label">display2 · 3rem · weight 400</div>
+      <div style="font-size:3rem;font-weight:400;line-height:3.5rem">The quick brown fox jumps over the lazy dog</div>
+    </div>
+    <div class="type-row">
+      <div class="type-label">display3 · 2.5rem · weight 400</div>
+      <div style="font-size:2.5rem;font-weight:400;line-height:3rem">The quick brown fox jumps over the lazy dog</div>
+    </div>
+    <div class="type-row">
+      <div class="type-label">title1 · 1.75rem · weight 600</div>
+      <div style="font-size:1.75rem;font-weight:600;line-height:2.25rem">The quick brown fox jumps over the lazy dog</div>
+    </div>
+    <div class="type-row">
+      <div class="type-label">title2 · 1.75rem · weight 400</div>
+      <div style="font-size:1.75rem;font-weight:400;line-height:2.25rem">The quick brown fox jumps over the lazy dog</div>
+    </div>
+    <div class="type-row">
+      <div class="type-label">title3 · 1.25rem · weight 600</div>
+      <div style="font-size:1.25rem;font-weight:600;line-height:1.75rem">The quick brown fox jumps over the lazy dog</div>
+    </div>
+    <div class="type-row">
+      <div class="type-label">title4 · 1.25rem · weight 400</div>
+      <div style="font-size:1.25rem;font-weight:400;line-height:1.75rem">The quick brown fox jumps over the lazy dog</div>
+    </div>
+    <div class="type-row">
+      <div class="type-label">headline · 1rem · weight 600</div>
+      <div style="font-size:1rem;font-weight:600;line-height:1.5rem">The quick brown fox jumps over the lazy dog</div>
+    </div>
+    <div class="type-row">
+      <div class="type-label">body · 1rem · weight 400</div>
+      <div style="font-size:1rem;font-weight:400;line-height:1.5rem">The quick brown fox jumps over the lazy dog</div>
+    </div>
+    <div class="type-row">
+      <div class="type-label">label1 · 0.875rem · weight 600</div>
+      <div style="font-size:0.875rem;font-weight:600;line-height:1.25rem">The quick brown fox jumps over the lazy dog</div>
+    </div>
+    <div class="type-row">
+      <div class="type-label">label2 · 0.875rem · weight 400</div>
+      <div style="font-size:0.875rem;font-weight:400;line-height:1.25rem">The quick brown fox jumps over the lazy dog</div>
+    </div>
+    <div class="type-row">
+      <div class="type-label">caption · 0.8125rem · weight 600</div>
+      <div style="font-size:0.8125rem;font-weight:600;line-height:1rem">CAPTION TEXT</div>
+    </div>
+    <div class="type-row">
+      <div class="type-label">legal · 0.8125rem · weight 400</div>
+      <div style="font-size:0.8125rem;font-weight:400;line-height:1rem">The quick brown fox jumps over the lazy dog</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Spacing Scale</h2>
+    <div class="spacing-row">
+      
+      <div><div class="spacing-block" style="width:0px;height:0px">0</div><div style="font-size:11px;text-align:center;margin-top:4px">0px</div></div>
+      <div><div class="spacing-block" style="width:8px;height:8px">1</div><div style="font-size:11px;text-align:center;margin-top:4px">8px</div></div>
+      <div><div class="spacing-block" style="width:16px;height:16px">2</div><div style="font-size:11px;text-align:center;margin-top:4px">16px</div></div>
+      <div><div class="spacing-block" style="width:24px;height:24px">3</div><div style="font-size:11px;text-align:center;margin-top:4px">24px</div></div>
+      <div><div class="spacing-block" style="width:32px;height:32px">4</div><div style="font-size:11px;text-align:center;margin-top:4px">32px</div></div>
+      <div><div class="spacing-block" style="width:2px;height:2px">0.25</div><div style="font-size:11px;text-align:center;margin-top:4px">2px</div></div>
+      <div><div class="spacing-block" style="width:4px;height:4px">0.5</div><div style="font-size:11px;text-align:center;margin-top:4px">4px</div></div>
+      <div><div class="spacing-block" style="width:6px;height:6px">0.75</div><div style="font-size:11px;text-align:center;margin-top:4px">6px</div></div>
+      <div><div class="spacing-block" style="width:12px;height:12px">1.5</div><div style="font-size:11px;text-align:center;margin-top:4px">12px</div></div>
+    </div>
+  </section>
+
+  <section id="components">
+    <h2>Components</h2>
+    <h3>Buttons</h3>
+    <div class="btn-row">
+      <button class="btn btn-primary">Primary</button>
+      <button class="btn btn-secondary">Secondary</button>
+      <button class="btn btn-ghost">Ghost</button>
+      <button class="btn btn-destructive">Destructive</button>
+      <button class="btn btn-positive">Positive</button>
+    </div>
+    <h3>Badges</h3>
+    <span class="badge badge-default">Default</span>
+    <span class="badge badge-primary">Primary</span>
+    <span class="badge badge-crypto">Crypto</span>
+    <span class="badge badge-stocks">Stocks</span>
+    <span class="badge badge-positive">+12.4%</span>
+    <span class="badge badge-negative">-3.2%</span>
+    <h3>Inputs</h3>
+    <input class="input" placeholder="Email address" type="email">
+    <h3>Alerts</h3>
+    <div class="alert alert-info">Your wallet is connected and ready to trade.</div>
+    <div class="alert alert-success">Order filled successfully.</div>
+    <h3>Cards & Stats</h3>
+    <div class="stat-grid">
+      <div class="stat-card"><div class="stat-label">Portfolio</div><div class="stat-value">$24,891.32</div></div>
+      <div class="stat-card"><div class="stat-label">24h Change</div><div class="stat-value price-up">+4.28%</div></div>
+      <div class="stat-card"><div class="stat-label">BTC Balance</div><div class="stat-value">0.8421</div></div>
+      <div class="stat-card"><div class="stat-label">Components</div><div class="stat-value">78</div></div>
+    </div>
+    <h3>Asset Table</h3>
+    <table>
+      <thead><tr><th>Asset</th><th>Price</th><th>24h</th><th>Type</th></tr></thead>
+      <tbody>
+        <tr><td><strong>BTC</strong> Bitcoin</td><td style="font-family:var(--defaultFont-mono)">$67,432.10</td><td class="price-up">+2.14%</td><td><span class="badge badge-crypto">crypto</span></td></tr>
+        <tr><td><strong>ETH</strong> Ethereum</td><td style="font-family:var(--defaultFont-mono)">$3,521.88</td><td class="price-down">-0.87%</td><td><span class="badge badge-crypto">crypto</span></td></tr>
+        <tr><td><strong>AAPL</strong> Apple Inc.</td><td style="font-family:var(--defaultFont-mono)">$198.42</td><td class="price-up">+1.03%</td><td><span class="badge badge-stocks">stocks</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="crypto">
+    <h2>Crypto Product Theme</h2>
+    <p class="subtitle">Blue-shaded extended collection for crypto trading surfaces</p>
+    <div class="theme-panel crypto">
+      <h3 style="color:rgb(0,82,255);margin-top:0">Crypto Portfolio</h3>
+      <div style="font-size:2rem;font-weight:600;font-family:var(--defaultFont-mono)">$18,432.50</div>
+      <div class="price-up">+5.67% today</div>
+      <div class="asset-row" style="margin-top:16px;background:#fff">
+        <div><span class="asset-symbol">BTC</span> <span style="color:var(--color-fgMuted)">Bitcoin</span></div>
+        <div><span style="font-family:var(--defaultFont-mono)">$67,432</span> <span class="price-up">+2.1%</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stocks">
+    <h2>Stocks Product Theme</h2>
+    <p class="subtitle">Green-shaded extended collection for equities & ETFs</p>
+    <div class="theme-panel stocks">
+      <h3 style="color:rgb(9,133,81);margin-top:0">Equities Portfolio</h3>
+      <div style="font-size:2rem;font-weight:600;font-family:var(--defaultFont-mono)">$6,458.82</div>
+      <div class="price-up">+1.24% today</div>
+      <div class="asset-row" style="margin-top:16px;background:#fff">
+        <div><span class="asset-symbol">AAPL</span> <span style="color:var(--color-fgMuted)">Apple Inc.</span></div>
+        <div><span style="font-family:var(--defaultFont-mono)">$198.42</span> <span class="price-up">+1.0%</span></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer style="text-align:center;padding:48px;color:var(--color-fgMuted);font-size:13px;border-top:1px solid var(--color-bgLine)">
+  Coinbox Design System · Tokens from <a href="https://github.com/coinbase/cds" style="color:var(--color-fgPrimary)">Coinbase CDS</a> · 2026-06-03
+</footer>
+</body>
+</html>

@@ -1,0 +1,475 @@
+{
+  "fileKey": "0lEF7ID4brCUxUw2Urr7x8",
+  "generatedAt": "2026-06-03T22:06:29.535Z",
+  "count": 78,
+  "components": {
+    "Button": {
+      "nodeId": "3:10",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=3-10",
+      "source": "ds-output/components/Button.tsx",
+      "id": "button"
+    },
+    "IconButton": {
+      "nodeId": "19:13",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=19-13",
+      "source": "ds-output/components/IconButton.tsx",
+      "id": "icon-button"
+    },
+    "Link": {
+      "nodeId": "19:6",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=19-6",
+      "source": "ds-output/components/Link.tsx",
+      "id": "link"
+    },
+    "Input": {
+      "nodeId": "14:15",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=14-15",
+      "source": "ds-output/components/Input.tsx",
+      "id": "input"
+    },
+    "TextArea": {
+      "nodeId": "24:2",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=24-2",
+      "source": "ds-output/components/TextArea.tsx",
+      "id": "textarea"
+    },
+    "PinInput": {
+      "nodeId": "50:41",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=50-41",
+      "source": "ds-output/components/PinInput.tsx",
+      "id": "pin-input"
+    },
+    "SearchBar": {
+      "nodeId": "50:44",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=50-44",
+      "source": "ds-output/components/SearchBar.tsx",
+      "id": "search-bar"
+    },
+    "Slider": {
+      "nodeId": "50:49",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=50-49",
+      "source": "ds-output/components/SearchBar.tsx",
+      "id": "slider"
+    },
+    "RadioGroup": {
+      "nodeId": "50:57",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=50-57",
+      "source": "ds-output/components/SearchBar.tsx",
+      "id": "radio-group"
+    },
+    "Switch": {
+      "nodeId": "24:14",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=24-14",
+      "source": "ds-output/components/FormControls.tsx",
+      "id": "switch"
+    },
+    "Checkbox": {
+      "nodeId": "24:22",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=24-22",
+      "source": "ds-output/components/FormControls.tsx",
+      "id": "checkbox"
+    },
+    "Select": {
+      "nodeId": "50:61",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=50-61",
+      "source": "ds-output/components/FormControls.tsx",
+      "id": "select"
+    },
+    "Alert": {
+      "nodeId": "15:18",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=15-18",
+      "source": "ds-output/components/Alert.tsx",
+      "id": "alert"
+    },
+    "Banner": {
+      "nodeId": "22:35",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=22-35",
+      "source": "ds-output/components/Banner.tsx",
+      "id": "banner"
+    },
+    "Toast": {
+      "nodeId": "51:35",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=51-35",
+      "source": "ds-output/components/Dropdown.tsx",
+      "id": "toast"
+    },
+    "Snackbar": {
+      "nodeId": "24:31",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=24-31",
+      "source": "ds-output/components/Feedback.tsx",
+      "id": "snackbar"
+    },
+    "Spinner": {
+      "nodeId": "51:38",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=51-38",
+      "source": "ds-output/components/Loader.tsx",
+      "id": "spinner"
+    },
+    "Skeleton": {
+      "nodeId": "23:6",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=23-6",
+      "source": "ds-output/components/Loader.tsx",
+      "id": "skeleton"
+    },
+    "ProgressBar": {
+      "nodeId": "23:2",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=23-2",
+      "source": "ds-output/components/Loader.tsx",
+      "id": "progress-bar"
+    },
+    "Coachmark": {
+      "nodeId": "55:84",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=55-84",
+      "source": "ds-output/components/Feedback.tsx",
+      "id": "coachmark"
+    },
+    "NotificationBell": {
+      "nodeId": "55:88",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=55-88",
+      "source": "ds-output/components/Feedback.tsx",
+      "id": "notification-bell"
+    },
+    "Modal": {
+      "nodeId": "51:48",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=51-48",
+      "source": "ds-output/components/Modal.tsx",
+      "id": "modal"
+    },
+    "Drawer": {
+      "nodeId": "51:53",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=51-53",
+      "source": "ds-output/components/Overlay.tsx",
+      "id": "drawer"
+    },
+    "BottomSheet": {
+      "nodeId": "51:58",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=51-58",
+      "source": "ds-output/components/Overlay.tsx",
+      "id": "bottom-sheet"
+    },
+    "Tooltip": {
+      "nodeId": "52:34",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=52-34",
+      "source": "ds-output/components/Overlay.tsx",
+      "id": "tooltip"
+    },
+    "ConfirmDialog": {
+      "nodeId": "24:23",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=24-23",
+      "source": "ds-output/components/Overlay.tsx",
+      "id": "confirm-dialog"
+    },
+    "Dropdown": {
+      "nodeId": "52:42",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=52-42",
+      "source": "ds-output/components/Dropdown.tsx",
+      "id": "dropdown"
+    },
+    "Navbar": {
+      "nodeId": "52:49",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=52-49",
+      "source": "ds-output/components/Navbar.tsx",
+      "id": "navbar"
+    },
+    "Breadcrumb": {
+      "nodeId": "52:54",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=52-54",
+      "source": "ds-output/components/Navigation.tsx",
+      "id": "breadcrumb"
+    },
+    "SectionHeader": {
+      "nodeId": "52:58",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=52-58",
+      "source": "ds-output/components/Navigation.tsx",
+      "id": "section-header"
+    },
+    "Pagination": {
+      "nodeId": "52:70",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=52-70",
+      "source": "ds-output/components/Navigation.tsx",
+      "id": "pagination"
+    },
+    "Stepper": {
+      "nodeId": "52:83",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=52-83",
+      "source": "ds-output/components/Navigation.tsx",
+      "id": "stepper"
+    },
+    "Sidebar": {
+      "nodeId": "52:93",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=52-93",
+      "source": "ds-output/components/Navigation.tsx",
+      "id": "sidebar"
+    },
+    "BottomNav": {
+      "nodeId": "23:47",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=23-47",
+      "source": "ds-output/components/Navigation.tsx",
+      "id": "bottom-nav"
+    },
+    "Tabs": {
+      "nodeId": "52:103",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=52-103",
+      "source": "ds-output/components/Tabs.tsx",
+      "id": "tabs"
+    },
+    "Table": {
+      "nodeId": "52:126",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=52-126",
+      "source": "ds-output/components/Table.tsx",
+      "id": "table"
+    },
+    "Badge": {
+      "nodeId": "14:28",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=14-28",
+      "source": "ds-output/components/Badge.tsx",
+      "id": "badge"
+    },
+    "Chip": {
+      "nodeId": "19:22",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=19-22",
+      "source": "ds-output/components/Chip.tsx",
+      "id": "chip"
+    },
+    "Tag": {
+      "nodeId": "53:34",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=53-34",
+      "source": "ds-output/components/Chip.tsx",
+      "id": "tag"
+    },
+    "FilterChip": {
+      "nodeId": "53:37",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=53-37",
+      "source": "ds-output/components/Chip.tsx",
+      "id": "filter-chip"
+    },
+    "Avatar": {
+      "nodeId": "53:40",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=53-40",
+      "source": "ds-output/components/Avatar.tsx",
+      "id": "avatar"
+    },
+    "ListCell": {
+      "nodeId": "22:12",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=22-12",
+      "source": "ds-output/components/ListCell.tsx",
+      "id": "list-cell"
+    },
+    "Accordion": {
+      "nodeId": "53:47",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=53-47",
+      "source": "ds-output/components/ListCell.tsx",
+      "id": "accordion"
+    },
+    "Collapsible": {
+      "nodeId": "53:52",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=53-52",
+      "source": "ds-output/components/ListCell.tsx",
+      "id": "collapsible"
+    },
+    "EmptyState": {
+      "nodeId": "22:25",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=22-25",
+      "source": "ds-output/components/ListCell.tsx",
+      "id": "empty-state"
+    },
+    "Card": {
+      "nodeId": "15:8",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=15-8",
+      "source": "ds-output/components/Card.tsx",
+      "id": "card"
+    },
+    "StatCard": {
+      "nodeId": "53:57",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=53-57",
+      "source": "ds-output/components/StatCard.tsx",
+      "id": "stat-card"
+    },
+    "PortfolioCard": {
+      "nodeId": "49:2",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=49-2",
+      "source": "ds-output/components/PortfolioCard.tsx",
+      "id": "portfolio-card"
+    },
+    "PricingCard": {
+      "nodeId": "23:24",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=23-24",
+      "source": "ds-output/components/Cards.tsx",
+      "id": "pricing-card"
+    },
+    "ChartCard": {
+      "nodeId": "53:62",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=53-62",
+      "source": "ds-output/components/Cards.tsx",
+      "id": "chart-card"
+    },
+    "MetricTile": {
+      "nodeId": "53:66",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=53-66",
+      "source": "ds-output/components/Cards.tsx",
+      "id": "metric-tile"
+    },
+    "MediaCard": {
+      "nodeId": "53:72",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=53-72",
+      "source": "ds-output/components/Cards.tsx",
+      "id": "media-card"
+    },
+    "ActionCard": {
+      "nodeId": "53:79",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=53-79",
+      "source": "ds-output/components/Cards.tsx",
+      "id": "action-card"
+    },
+    "Display1": {
+      "nodeId": "54:33",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=54-33",
+      "source": "ds-output/components/Typography.tsx",
+      "id": "display-1"
+    },
+    "Display2": {
+      "nodeId": "54:35",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=54-35",
+      "source": "ds-output/components/Typography.tsx",
+      "id": "display-2"
+    },
+    "Display3": {
+      "nodeId": "54:37",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=54-37",
+      "source": "ds-output/components/Typography.tsx",
+      "id": "display-3"
+    },
+    "Title1": {
+      "nodeId": "54:39",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=54-39",
+      "source": "ds-output/components/Typography.tsx",
+      "id": "title-1"
+    },
+    "Title2": {
+      "nodeId": "54:41",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=54-41",
+      "source": "ds-output/components/Typography.tsx",
+      "id": "title-2"
+    },
+    "Title3": {
+      "nodeId": "54:43",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=54-43",
+      "source": "ds-output/components/Typography.tsx",
+      "id": "title-3"
+    },
+    "Headline": {
+      "nodeId": "54:45",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=54-45",
+      "source": "ds-output/components/Typography.tsx",
+      "id": "headline"
+    },
+    "Body": {
+      "nodeId": "54:47",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=54-47",
+      "source": "ds-output/components/Typography.tsx",
+      "id": "body"
+    },
+    "Label": {
+      "nodeId": "54:49",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=54-49",
+      "source": "ds-output/components/Typography.tsx",
+      "id": "label"
+    },
+    "Caption": {
+      "nodeId": "54:51",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=54-51",
+      "source": "ds-output/components/Typography.tsx",
+      "id": "caption"
+    },
+    "Code": {
+      "nodeId": "54:53",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=54-53",
+      "source": "ds-output/components/Typography.tsx",
+      "id": "code"
+    },
+    "Legal": {
+      "nodeId": "54:55",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=54-55",
+      "source": "ds-output/components/Typography.tsx",
+      "id": "legal"
+    },
+    "PriceDisplay": {
+      "nodeId": "55:35",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=55-35",
+      "source": "ds-output/components/PriceDisplay.tsx",
+      "id": "price-display"
+    },
+    "AssetRow": {
+      "nodeId": "49:10",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=49-10",
+      "source": "ds-output/components/AssetRow.tsx",
+      "id": "asset-row"
+    },
+    "SegmentedControl": {
+      "nodeId": "19:33",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=19-33",
+      "source": "ds-output/components/Trading.tsx",
+      "id": "segmented-control"
+    },
+    "TradeForm": {
+      "nodeId": "55:45",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=55-45",
+      "source": "ds-output/components/Trading.tsx",
+      "id": "trade-form"
+    },
+    "WalletAddress": {
+      "nodeId": "23:44",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=23-44",
+      "source": "ds-output/components/Trading.tsx",
+      "id": "wallet-address"
+    },
+    "PercentChange": {
+      "nodeId": "55:38",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=55-38",
+      "source": "ds-output/components/Trading.tsx",
+      "id": "percent-change"
+    },
+    "OrderBookRow": {
+      "nodeId": "55:50",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=55-50",
+      "source": "ds-output/components/Crypto.tsx",
+      "id": "order-book-row"
+    },
+    "MarketTicker": {
+      "nodeId": "55:60",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=55-60",
+      "source": "ds-output/components/Crypto.tsx",
+      "id": "market-ticker"
+    },
+    "CryptoIcon": {
+      "nodeId": "55:62",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=55-62",
+      "source": "ds-output/components/Crypto.tsx",
+      "id": "crypto-icon"
+    },
+    "BalanceRow": {
+      "nodeId": "55:66",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=55-66",
+      "source": "ds-output/components/Crypto.tsx",
+      "id": "balance-row"
+    },
+    "TransactionRow": {
+      "nodeId": "23:43",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=23-43",
+      "source": "ds-output/components/Crypto.tsx",
+      "id": "transaction-row"
+    },
+    "Hero": {
+      "nodeId": "55:72",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=55-72",
+      "source": "ds-output/components/Hero.tsx",
+      "id": "hero"
+    },
+    "Carousel": {
+      "nodeId": "55:80",
+      "url": "https://www.figma.com/design/0lEF7ID4brCUxUw2Urr7x8/Coinbox-Design-System?node-id=55-80",
+      "source": "ds-output/components/Feedback.tsx",
+      "id": "carousel"
+    }
+  }
+}

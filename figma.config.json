@@ -1,0 +1,22 @@
+{
+  "codeConnect": {
+    "parser": "react",
+    "include": [
+      "ds-output/components/**/*.figma.ts",
+      "ds-output/components/**/*.tsx"
+    ],
+    "exclude": [
+      "**/node_modules/**",
+      "ds-output/showcase/**",
+      "**/*.test.tsx"
+    ],
+    "label": "React",
+    "language": "typescript",
+    "importPaths": {
+      "ds-output/components/*": "@coinbox/components"
+    },
+    "paths": {
+      "@coinbox/components/*": ["ds-output/components/*"]
+    }
+  }
+}
