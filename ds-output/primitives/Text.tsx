@@ -1,7 +1,7 @@
 import React from 'react';
 import type { ElementType, ReactNode } from 'react';
-import type { ColorToken, FontScale } from '../tokens/types';
-import { colorValue, fontStyle, mergeStyles } from '../utils/styles';
+import type { FontScale } from '../tokens/types';
+import { colorValue, fontStyle, mergeStyles, type ColorToken } from '../utils/styles';
 
 export interface TextProps {
   as?: ElementType;
@@ -10,6 +10,7 @@ export interface TextProps {
   align?: 'left' | 'center' | 'right';
   truncate?: boolean;
   mono?: boolean;
+  id?: string;
   children?: ReactNode;
   className?: string;
   style?: React.CSSProperties;
@@ -29,6 +30,7 @@ export function Text({
   align,
   truncate,
   mono,
+  id,
   children,
   className,
   style,
@@ -36,6 +38,7 @@ export function Text({
   const Component = as ?? defaultElement[font];
   return (
     <Component
+      id={id}
       className={className}
       style={mergeStyles(
         fontStyle(font),

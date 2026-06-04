@@ -5,6 +5,7 @@ export { Link, type LinkProps } from './Link';
 
 // Form inputs
 export { Input, SearchInput, FormField, type InputProps } from './Input';
+export { FormPanel, type FormPanelProps } from './FormPanel';
 export { TextArea } from './TextArea';
 export { PinInput } from './PinInput';
 export { SearchBar, Slider, RadioGroup } from './SearchBar';

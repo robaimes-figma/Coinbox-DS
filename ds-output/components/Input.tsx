@@ -1,7 +1,7 @@
 import React from 'react';
 import type { InputHTMLAttributes } from 'react';
 import { VStack } from '../primitives/Stack';
-import { Caption } from '../primitives/Text';
+import { Caption, Label } from '../primitives/Text';
 import { mergeStyles, focusRing, spaceValue, radiusValue, fontStyle } from '../utils/styles';
 
 export interface InputProps extends InputHTMLAttributes<HTMLInputElement> {

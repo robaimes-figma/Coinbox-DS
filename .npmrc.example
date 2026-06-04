@@ -1,0 +1,5 @@
+# DO NOT put your real token in this file — it may be committed to git.
+# Copy the snippet from Figma Admin → Resources → npm registry → View configuration
+# into `.npmrc` in this folder instead (`.npmrc` is gitignored).
+@devmaprivate:registry=https://registry.figma.com/npm/0a1b6f26-f4df-4044-be87-56196a988552/registry/
+//registry.figma.com/npm/0a1b6f26-f4df-4044-be87-56196a988552/registry/:_authToken=figp_paste_token_in_dot_npmrc_not_here

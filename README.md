@@ -21,6 +21,55 @@ npm run build:showcase
 open ds-output/showcase/index.html
 ```
 
+## Install as a private package (Figma Make)
+
+Published to your org's **Figma private npm registry** as `@devmaprivate/coinbox-ds` for use in [Figma Make kits](https://developers.figma.com/docs/code/bring-your-design-system-package/).
+
+### One-time setup (maintainers)
+
+1. In Figma **Admin → Resources → npm registry**, copy the `.npmrc` snippet (org admin).
+2. Save it as a local `.npmrc` in this repo (gitignored — never commit tokens).
+### Publish to Figma
+
+1. In Figma **Admin → Resources → npm registry → View configuration**, copy the snippet.
+2. Paste it into **`.npmrc`** in this repo root — **not** `.npmrc.example` (that file can be committed to git).
+3. Save `.npmrc`, then publish:
+
+```bash
+npm run publish:figma
+```
+
+If you get `401` / `token_invalid`, open **View configuration** again (this invalidates the old token), copy the new snippet, and replace the contents of `.npmrc`.
+
+### Use in a Make kit
+
+```bash
+npm install @devmaprivate/coinbox-ds
+```
+
+```tsx
+import '@devmaprivate/coinbox-ds/styles.css';
+import {
+  ThemeProvider,
+  cryptoTheme,
+  Button,
+  PortfolioCard,
+} from '@devmaprivate/coinbox-ds';
+```
+
+See [Figma docs: Bring your design system package to a Make kit](https://developers.figma.com/docs/code/bring-your-design-system-package/).
+
+### Make kit guidelines
+
+Context files for Figma Make live in [`make-kit/`](make-kit/):
+
+- `guidelines.md` — design intent and layout patterns
+- `components.md` — all 78 components with variants
+- `styles.md` — typography, spacing, product themes
+- `tokens.md` — semantic token reference
+
+Add these to your Make kit so generated prototypes follow Coinbase design conventions.
+
 ## Usage in React
 
 ```tsx

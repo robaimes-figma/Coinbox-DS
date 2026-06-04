@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "declaration": true,
+    "declarationMap": true,
+    "outDir": "dist",
+    "rootDir": "ds-output",
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "types": []
+  },
+  "include": ["ds-output/**/*.ts", "ds-output/**/*.tsx"],
+  "exclude": ["ds-output/**/*.figma.ts", "ds-output/showcase/**"]
+}

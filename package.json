@@ -1,17 +1,42 @@
 {
-  "name": "@coinbox/design-system",
+  "name": "@devmaprivate/coinbox-ds",
   "version": "1.0.0",
   "description": "Coinbase-inspired React design system with crypto/stocks product themes",
   "type": "module",
-  "main": "./ds-output/index.ts",
-  "types": "./ds-output/index.ts",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./styles.css": "./dist/styles/globals.css",
+    "./fonts.css": "./dist/fonts/fonts.css"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
   "scripts": {
     "generate:tokens": "node scripts/generate-tokens.cjs",
+    "build": "node scripts/build-package.cjs",
     "build:showcase": "node scripts/build-showcase.cjs",
+    "prepack": "npm run build",
     "typecheck": "tsc --noEmit",
     "code-connect:generate": "node scripts/generate-code-connect.cjs",
     "code-connect:publish": "figma connect publish",
-    "code-connect:preview": "figma connect preview"
+    "code-connect:preview": "figma connect preview",
+    "publish:figma": "node scripts/check-npmrc.cjs && npm run build && npm publish --userconfig .npmrc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/robaimes-figma/Coinbox-DS.git"
+  },
+  "publishConfig": {
+    "registry": "https://registry.figma.com/npm/0a1b6f26-f4df-4044-be87-56196a988552/registry/"
   },
   "peerDependencies": {
     "react": ">=18.0.0",
@@ -23,5 +48,11 @@
     "@types/react-dom": "^18.3.0",
     "typescript": "^5.5.0"
   },
-  "keywords": ["design-system", "coinbase", "crypto", "react", "figma"]
+  "keywords": [
+    "design-system",
+    "coinbase",
+    "crypto",
+    "react",
+    "figma"
+  ]
 }
